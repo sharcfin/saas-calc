@@ -92,7 +92,7 @@ function Landing() {
       <p className="mt-8 max-w-2xl text-base font-medium leading-relaxed sm:text-lg">
         Free and anonymous. Your numbers stay in your browser.
       </p>
-      <div className="mt-6">
+      <div className="mt-6 flex flex-wrap gap-3">
         <Button asChild size="lg" className="h-12 px-6 shadow-none">
           <Link
             to="/inputs"
@@ -103,6 +103,19 @@ function Landing() {
             }
           >
             Run my analysis
+            <ArrowRight aria-hidden="true" />
+          </Link>
+        </Button>
+        <Button asChild variant="outline" size="lg" className="h-12 px-6 shadow-none">
+          <Link
+            to="/overview"
+            onClick={() =>
+              track("project.calculator_entered", {
+                destination: "overview",
+              })
+            }
+          >
+            Explore the demo companies
             <ArrowRight aria-hidden="true" />
           </Link>
         </Button>

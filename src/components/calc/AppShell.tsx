@@ -10,6 +10,7 @@ import { benchmarkDisclaimer } from "@/lib/boardSummary";
 import { fmtMonthLabel } from "@/lib/format";
 import { SHOW_BENCHMARKS } from "@/lib/config";
 import { POSITIONING } from "@/lib/positioning";
+import { SAMPLES, isSampleId } from "@/lib/samples";
 import type { StageId } from "@/lib/types";
 import { useAppState } from "@/state/app-state";
 
@@ -65,8 +66,18 @@ const selectCls =
   "h-9 min-w-0 w-full rounded-md border border-border bg-background px-2 text-sm text-foreground tabular sm:w-auto";
 
 export function AppShell({ children }: { children: ReactNode }) {
-  const { dataset, isSample, endIndex, setEndIndex, stage, setStage, theme, toggleTheme } =
-    useAppState();
+  const {
+    dataset,
+    isSample,
+    sampleId,
+    setSampleId,
+    endIndex,
+    setEndIndex,
+    stage,
+    setStage,
+    theme,
+    toggleTheme,
+  } = useAppState();
   const { pathname } = useLocation();
   const isMarketing = MARKETING_PATHS.has(pathname);
   const isLanding = pathname === "/";
@@ -121,12 +132,33 @@ export function AppShell({ children }: { children: ReactNode }) {
               </Button>
             ) : (
               <>
-                <span
-                  className="min-w-0 truncate text-sm font-semibold sm:max-w-40"
-                  title={dataset.companyName}
-                >
-                  {dataset.companyName}
-                </span>
+                {isSample ? (
+                  <label className="flex min-w-0 flex-col gap-1 text-xs text-muted-foreground sm:flex-row sm:items-center">
+                    Example company
+                    <select
+                      aria-label="Example company"
+                      className={selectCls}
+                      value={sampleId}
+                      onChange={(e) => {
+                        const id = e.target.value;
+                        if (isSampleId(id)) setSampleId(id);
+                      }}
+                    >
+                      {SAMPLES.map((sample) => (
+                        <option key={sample.id} value={sample.id}>
+                          {sample.label}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                ) : (
+                  <span
+                    className="min-w-0 truncate text-sm font-semibold sm:max-w-40"
+                    title={dataset.companyName}
+                  >
+                    {dataset.companyName}
+                  </span>
+                )}
                 <label className="flex min-w-0 flex-col gap-1 text-xs text-muted-foreground sm:flex-row sm:items-center">
                   Period
                   <select

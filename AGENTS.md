@@ -52,6 +52,7 @@ use the editor.
 - Share positioning constants in src/lib/positioning.ts between UI and deterministic summary exports, and keep the Overview intro preference in its own versioned localStorage key. Why: copy stays consistent and resetting the intro cannot erase company inputs.
 - Derive sitemap URLs from required staticData.sitemap decisions using src/lib/sitemap.ts and the sitemap server route; omit lastmod unless a page has an authoritative content timestamp. Why: new routes make explicit public-discovery decisions without exposing browser inputs or inventing modification dates.
 - Built-in example companies live in src/lib/samples.ts (CSV copies in src/data); the chosen example is its own localStorage key and switching never touches own data. Why: visitors compare scenarios without risking their inputs.
+- Keep an example-company selector in the shared calculator header while sample data is active and a demo entry link on the landing page. Why: examples remain reachable from every dashboard without putting calculator state on the homepage.
 
 - CSV import rejects files that would yield wrong numbers (missing required columns, duplicate months, blank required cells); only optional columns default to 0, with a note. Why: a confident wrong number costs more than an error message.
 - Rejected CSV repairs stay in component memory and pass through the existing parseCsv validator before replacing company data. Why: editing cannot bypass import rules or send inputs off-device.
