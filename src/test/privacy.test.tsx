@@ -1,4 +1,7 @@
-import { act, render } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, screen, within } from "@testing-library/react";
+import { QueryClient } from "@tanstack/react-query";
+import { createMemoryHistory, createRouter, RouterProvider } from "@tanstack/react-router";
+import { routeTree } from "@/routeTree.gen";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { Component, type ReactNode } from "react";
 import { reportLovableError } from "@/lib/lovable-error-reporting";
@@ -46,9 +49,42 @@ describe("privacy", () => {
     vi.spyOn(console, "error").mockImplementation(() => {});
   });
   afterEach(() => {
+    cleanup();
     vi.restoreAllMocks();
     captureException.mockReset();
     sendEvent.mockReset();
+  });
+
+  it("keeps entered company and financial values when reading the policy and returning", async () => {
+    localStorage.setItem("saic:data:v1", JSON.stringify(sample));
+    const router = createRouter({
+      routeTree,
+      history: createMemoryHistory({ initialEntries: ["/inputs"] }),
+      context: { queryClient: new QueryClient() },
+    });
+    await router.load();
+    render(<RouterProvider router={router} />);
+    fireEvent.change(screen.getByRole("textbox", { name: "Company name" }), {
+      target: { value: "Harborline" },
+    });
+    const financialInput = screen.getAllByRole("spinbutton")[0];
+    if (!financialInput) throw new Error("Missing financial input");
+    const fieldLabel = financialInput.getAttribute("aria-label");
+    if (!fieldLabel) throw new Error("Missing financial field label");
+    fireEvent.change(financialInput, { target: { value: "7654321" } });
+    const stored = localStorage.getItem("saic:data:v1");
+    await act(async () => {
+      fireEvent.click(
+        within(screen.getByRole("banner")).getByRole("link", { name: "Data & Privacy" }),
+      );
+    });
+    expect(router.state.location.pathname).toBe("/privacy");
+    await act(async () => {
+      await router.navigate({ to: "/inputs" });
+    });
+    expect(screen.getByRole("textbox", { name: "Company name" })).toHaveValue("Harborline");
+    expect(screen.getAllByRole("spinbutton", { name: fieldLabel })[0]).toHaveValue(7654321);
+    expect(localStorage.getItem("saic:data:v1")).toBe(stored);
   });
 
   it("error reports carry no inputs or company name while user data is loaded", async () => {

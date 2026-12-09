@@ -174,6 +174,15 @@ function Glossary() {
       </section>
       <section>
         <h2 className={heading}>Benchmark sources</h2>
+        <p className="mb-3 text-sm">
+          <Link
+            to="/privacy"
+            hash="benchmark-sources"
+            className="text-primary underline underline-offset-4"
+          >
+            Benchmark methodology and reuse terms
+          </Link>
+        </p>
         {SHOW_BENCHMARKS ? (
           <p className="text-sm">
             <a

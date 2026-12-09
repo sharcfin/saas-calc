@@ -45,7 +45,15 @@ const cells = (row: string) =>
     .split("|")
     .map((c) => c.trim());
 
-export function PolicyMarkdown({ source }: { source: string }) {
+export function PolicyMarkdown({
+  source,
+  embedded = false,
+}: {
+  source: string;
+  embedded?: boolean;
+}) {
+  const Title = embedded ? "h3" : "h1";
+  const Heading = embedded ? "h3" : "h2";
   const blocks = source.trim().split(/\n\s*\n/);
   return (
     <div className="flex max-w-3xl flex-col gap-4 text-sm text-muted-foreground">
@@ -54,18 +62,18 @@ export function PolicyMarkdown({ source }: { source: string }) {
         const first = lines[0] ?? "";
         if (first.startsWith("# "))
           return (
-            <h1 key={bi} className="text-2xl font-semibold tracking-tight text-foreground">
+            <Title key={bi} className="text-2xl font-semibold text-foreground">
               {first.slice(2)}
-            </h1>
+            </Title>
           );
         if (first.startsWith("## "))
           return (
-            <h2
+            <Heading
               key={bi}
-              className="mt-4 border-t border-border pt-6 text-lg font-semibold tracking-tight text-foreground"
+              className="mt-4 border-t border-border pt-6 text-lg font-semibold text-foreground"
             >
               {first.slice(3)}
-            </h2>
+            </Heading>
           );
         if (first.startsWith("- "))
           return (

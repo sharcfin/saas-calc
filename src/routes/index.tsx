@@ -32,11 +32,10 @@ function Landing() {
         />
         <div className="min-w-0">
           <h1 className="font-semibold">
-            <span className="block text-4xl leading-[1.08] sm:text-6xl">
-              SaaS & AI Sharculator
-            </span>
+            <span className="block text-4xl leading-[1.08] sm:text-6xl">SaaS & AI Sharculator</span>
             <span className="mt-3 block text-lg font-medium text-primary sm:text-2xl">
-              Instantly calculate, benchmark, and interpret SaaS & AI metrics with Sharc's free SaaS + AI Efficiency Calculator.
+              Instantly calculate, benchmark, and interpret SaaS & AI metrics with Sharc's free SaaS
+              + AI Efficiency Calculator.
             </span>
           </h1>
         </div>
@@ -62,8 +61,8 @@ function Landing() {
             burn, and runway in one view.
           </li>
           <li>
-            <span className="font-semibold">Take it to the room:</span> a benchmarked and actionable summary
-            ready for your next board or budget discussion.
+            <span className="font-semibold">Take it to the room:</span> a benchmarked and actionable
+            summary ready for your next board or budget discussion.
           </li>
         </ol>
       </section>
@@ -80,7 +79,10 @@ function Landing() {
       </section>
 
       <p className="mt-8 max-w-2xl text-base font-medium leading-relaxed sm:text-lg">
-        Free and anonymous. Your numbers stay in your browser.
+        Free and anonymous. Your numbers stay in your browser.{" "}
+        <Link to="/privacy" className="text-primary underline underline-offset-4">
+          Data &amp; Privacy
+        </Link>
       </p>
       <div className="mt-6 flex flex-wrap gap-3">
         <Button asChild size="lg" className="h-12 px-6 shadow-none">
@@ -145,7 +147,8 @@ function Landing() {
           </Button>
         </div>
         <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-          All rights reserved. Using or reproducing the project’s prompts, code base, or outputs requires written approval.
+          All rights reserved. Using or reproducing the project’s prompts, code base, or outputs
+          requires written approval.
         </p>
       </section>
     </section>

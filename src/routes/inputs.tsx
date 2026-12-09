@@ -1,7 +1,7 @@
 import { track } from "@/lib/analytics";
 import { SampleSwitcher } from "@/components/calc/SampleSwitcher";
 import { CsvRepair } from "@/components/calc/CsvRepair";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useRef, useState } from "react";
 import { PageHeader } from "@/components/calc/AppShell";
 import { ConfiguredSharcPrompt } from "@/components/calc/ContactPositioning";
@@ -199,6 +199,17 @@ function Inputs() {
         title="Inputs"
         intro="Monthly, in USD. Enter 13 months so the first quarter has prior-period S&M. Losses are positive numbers. Everything stays in this browser."
       />
+      <p className="mb-4 text-sm text-muted-foreground">
+        Your financial inputs and CSV contents stay in this browser.{" "}
+        <Link
+          to="/privacy"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-primary underline underline-offset-4"
+        >
+          Data, Privacy &amp; Use (opens in a new tab)
+        </Link>
+      </p>
       <div className="mb-4 flex flex-wrap items-end gap-3">
         <label className="flex min-w-0 w-full flex-col gap-1 text-sm sm:w-auto">
           <span className="text-muted-foreground">Company name</span>

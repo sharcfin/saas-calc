@@ -6,6 +6,7 @@ import { toast } from "sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Route as InputsRoute } from "@/routes/inputs";
 import { AppStateProvider } from "@/state/app-state";
+import { TestRouterContext } from "./router-context";
 
 vi.mock("sonner", () => ({ toast: { success: vi.fn() } }));
 
@@ -21,7 +22,9 @@ function renderInputs() {
   render(
     <TooltipProvider>
       <AppStateProvider>
-        <Inputs />
+        <TestRouterContext>
+          <Inputs />
+        </TestRouterContext>
       </AppStateProvider>
     </TooltipProvider>,
   );

@@ -8,6 +8,7 @@ import { routeTree } from "@/routeTree.gen";
 import { AppStateProvider } from "@/state/app-state";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { GITHUB_URL } from "@/lib/links";
+import { TestRouterContext } from "./router-context";
 
 const track = vi.fn(() => null);
 const writeText = vi.fn();
@@ -32,7 +33,9 @@ describe("Calculator analytics privacy", () => {
     render(
       <TooltipProvider>
         <AppStateProvider>
-          <Inputs />
+          <TestRouterContext>
+            <Inputs />
+          </TestRouterContext>
         </AppStateProvider>
       </TooltipProvider>,
     );

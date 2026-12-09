@@ -13,6 +13,7 @@ import {
 import { Route as InputsRoute } from "@/routes/inputs";
 import { Route as SummaryRoute } from "@/routes/board-summary";
 import { AppStateProvider } from "@/state/app-state";
+import { TestRouterContext } from "./router-context";
 
 const urls = vi.hoisted(() => ({
   booking: "https://cal.example.com/sharc/walkthrough",
@@ -59,7 +60,9 @@ function renderInputs() {
   render(
     <TooltipProvider>
       <AppStateProvider>
-        <Inputs />
+        <TestRouterContext>
+          <Inputs />
+        </TestRouterContext>
       </AppStateProvider>
     </TooltipProvider>,
   );

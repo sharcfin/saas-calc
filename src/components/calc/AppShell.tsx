@@ -112,16 +112,24 @@ export function AppShell({ children }: { children: ReactNode }) {
               </>
             )}
           </Link>
-          <Button
-            variant="ghost"
-            size="icon"
-            type="button"
-            onClick={toggleTheme}
-            aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
-            className="h-9 w-9 shrink-0 lg:order-3"
-          >
-            {theme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
-          </Button>
+          <div className="flex items-center gap-2 lg:order-3">
+            <Link
+              to="/privacy"
+              className="rounded-md px-1 py-2 text-sm font-medium text-primary hover:underline focus-visible:outline-2 focus-visible:outline-ring"
+            >
+              Data &amp; Privacy
+            </Link>
+            <Button
+              variant="ghost"
+              size="icon"
+              type="button"
+              onClick={toggleTheme}
+              aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+              className="h-9 w-9 shrink-0 lg:order-3"
+            >
+              {theme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+            </Button>
+          </div>
           <div className="col-span-2 grid min-w-0 grid-cols-1 items-end gap-2 sm:flex sm:flex-wrap sm:items-center sm:gap-3 lg:order-2 lg:ml-auto">
             {isLanding ? null : isMarketing ? (
               <Button asChild className="shadow-none">
@@ -273,7 +281,7 @@ export function AppShell({ children }: { children: ReactNode }) {
                 to="/privacy"
                 className="underline decoration-border underline-offset-4 hover:text-foreground"
               >
-                Privacy
+                Data, Privacy &amp; Use
               </Link>
               <span aria-hidden="true">·</span>
               <Link

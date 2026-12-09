@@ -7,6 +7,7 @@ import { parseCsv } from "@/lib/csv";
 import { csvGrid, gridCsv } from "@/lib/csv-repair";
 import { Route as InputsRoute } from "@/routes/inputs";
 import { AppStateProvider } from "@/state/app-state";
+import { TestRouterContext } from "./router-context";
 
 const originalCsv = readFileSync(path.resolve(__dirname, "fixtures/larkspur-sample.csv"), "utf8");
 
@@ -19,7 +20,9 @@ function renderInputs() {
   render(
     <TooltipProvider>
       <AppStateProvider>
-        <Inputs />
+        <TestRouterContext>
+          <Inputs />
+        </TestRouterContext>
       </AppStateProvider>
     </TooltipProvider>,
   );
