@@ -41,9 +41,9 @@ function Landing() {
           </h1>
         </div>
       </div>
-      <section aria-labelledby="no-login-required" className="mt-10">
-        <h2 id="no-login-required" className="text-xl font-semibold">
-          No login required.
+      <section aria-labelledby="no-login-or-payment" className="mt-10">
+        <h2 id="no-login-or-payment" className="text-xl font-semibold">
+          No login or payment info required.
         </h2>
       </section>
 
