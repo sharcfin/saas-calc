@@ -2,6 +2,8 @@ import { createFileRoute } from "@tanstack/react-router";
 import { PageHeader } from "@/components/calc/AppShell";
 import { MetricTile, TileGrid } from "@/components/calc/MetricTile";
 import { pageHead } from "@/lib/head";
+import { grossMarginT12m } from "@/lib/metrics";
+import { fmtPct } from "@/lib/format";
 import { useAppState } from "@/state/app-state";
 
 export const Route = createFileRoute("/unit-economics")({
@@ -16,7 +18,12 @@ export const Route = createFileRoute("/unit-economics")({
 });
 
 function UnitEconomics() {
-  const { report } = useAppState();
+  const { report, dataset, endIndex } = useAppState();
+  const trailingMargin = grossMarginT12m(dataset.rows, endIndex);
+  const trailingNote =
+    trailingMargin.value === null
+      ? `T12M gross margin: n/m. ${trailingMargin.reason ?? "Not enough data."}`
+      : `T12M gross margin: ${fmtPct(trailingMargin.value)}${trailingMargin.note ? ` (${trailingMargin.note})` : ""}.`;
   return (
     <>
       <PageHeader
@@ -26,7 +33,12 @@ function UnitEconomics() {
       <TileGrid>
         {(["grossMargin", "cac", "cacPayback", "magicNumber", "ltv", "ltvToCac"] as const).map(
           (id) => (
-            <MetricTile key={id} id={id} tile={report.tiles[id]} />
+            <MetricTile
+              key={id}
+              id={id}
+              tile={report.tiles[id]}
+              {...(id === "grossMargin" ? { tooltipNote: trailingNote } : {})}
+            />
           ),
         )}
       </TileGrid>

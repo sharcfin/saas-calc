@@ -290,12 +290,20 @@ export function AppShell({ children }: { children: ReactNode }) {
   );
 }
 
-export function PageHeader({ title, intro }: { title: string; intro?: string }) {
+export function PageHeader({
+  title,
+  intro,
+  showCompany = true,
+}: {
+  title: string;
+  intro?: string;
+  showCompany?: boolean;
+}) {
   return (
     <div className="mb-6">
       <div className="grid min-w-0 grid-cols-1 items-center gap-x-4 gap-y-3 sm:grid-cols-[minmax(0,1fr)_auto]">
         <h1 className="min-w-0 text-2xl font-semibold leading-tight">{title}</h1>
-        <CompanyName />
+        {showCompany ? <CompanyName /> : null}
       </div>
       {intro ? <p className="mt-1 max-w-2xl text-muted-foreground">{intro}</p> : null}
     </div>

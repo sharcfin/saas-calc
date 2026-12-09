@@ -64,3 +64,4 @@ use the editor.
 - Benchmark bands may lack a p25 (null in src/data/benchmarks.json); median comparisons in reads use literal direction words per metric. Why: never state a figure the source does not show, or a sentence that contradicts its numbers.
 - The public build method uses static teaching content in src/lib/build-method.ts and a neutral shell at /how-it-was-built; /how-i-built-it redirects 301 and is excluded from the sitemap. Why: teach a reusable process while preserving old shared links.
 - Dashboard tile columns follow available content width through the shared metric-grid rule; dense charts scroll within ChartPanel. Why: sidebar and opportunity panels must not squeeze values or chart labels on smaller screens.
+- Glossary tables use definitions.ts for formulas and glossary.ts for reads, tags and thresholds; tile IDs are metric IDs. Why: reference content and linked calculations stay aligned.

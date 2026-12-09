@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] BS-015: Rebuilt Glossary with shared formulas, data-driven tags and sources, generated thresholds, mobile cards, metric links, and T12M gross margin tooltip (201 tests pass; 375px, 768px and 1280px verified)
+- [ ] Additional benchmark sources: waits on High Alpha and KeyBanc reports and written republication permissions before adding figures
+
 - [x] Homepage metadata: refresh the stale title and description to match the new landing copy, with a test pinning both (189 tests pass; preview HTML verified)
 
 - [x] Landing page: rewrite the contents around the leak-focused headline, why it matters, how it works, what you'll see, and one "Run my analysis" call to action, with the input list confirmed against the actual fields (186 tests pass; desktop and phone verified)
@@ -35,7 +38,7 @@
 - [x] Landing page at /, calculator moved to /overview, new About page at /about
 - [x] Benchmarkit permission granted; bands restored and shown by default (decision 21)
 - [ ] Confirm the <$5M ARR-per-employee p25 with Benchmarkit (waits on Sheena)
-- [ ] Replace docs/glossary.md wording with the official glossary doc if it differs (waits on the glossary file)
+- [x] Replace docs/glossary.md with the BS-015 reference generated from shared definitions and glossary content
 - [x] Apply uploaded brand artwork across site and favicon, with a 1200x630 shared-link thumbnail and absolute page metadata
 - [x] Native cookie-free analytics for visits, calculator entry, input and settings actions, and summary outputs
 - [x] Swap GITHUB_URL in src/lib/links.ts for the repository URL

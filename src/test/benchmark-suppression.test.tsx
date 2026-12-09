@@ -28,9 +28,7 @@ describe("benchmark display", () => {
 
   it("names the licensed source in the glossary", () => {
     const doc = readFileSync(path.resolve(__dirname, "../../docs/glossary.md"), "utf8");
-    expect(doc).toContain(
-      "Benchmarkit 2026 B2B SaaS & AI-Native Metrics, republished with written permission.",
-    );
+    expect(doc).toContain("Benchmarkit and Aleph, 2026 SaaS & AI Performance Benchmarks");
   });
 
   it("shows the band and source link when benchmarks are on", () => {

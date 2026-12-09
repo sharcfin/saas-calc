@@ -4,6 +4,8 @@ Semantic versioning. Any formula change is a major version with a note on what c
 
 ## 1.0.0 (unreleased)
 
+- BS-015: rebuilt the Glossary with section tables and phone cards, metric tile links, shared formulas, data-driven benchmark tags and attribution, all shared opportunity thresholds, and no Company field. Gross margin's formula tooltip now includes its T12M value and any partial-period note. Additional benchmark figures remain pending reports and permission.
+
 - Homepage metadata: the browser tab title is now "Sharc | Find where your SaaS growth is leaking" and the description matches the landing copy, so the preview, search results and link previews agree with the page. A test pins the title and description.
 - Landing page: the headline now leads with "Find where your SaaS growth is leaking." followed by the free Sharc demo, Why it matters, How it works, What you'll see, the free and anonymous note, and a single "Run my analysis" call to action into Inputs. The input list names the fields the calculator actually asks for: monthly ARR moves, customer counts, revenue and costs, spend by function and by resource class, headcount, and cash over thirteen months.
 - Dashboard sizing: tablet navigation no longer consumes a sidebar, header controls align in a phone grid, tiles choose columns from available space, metric notes stay below values, and dense charts scroll within their own panels rather than squeezing labels. No calculation changes.

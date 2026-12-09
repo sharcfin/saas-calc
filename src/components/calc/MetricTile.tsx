@@ -79,16 +79,19 @@ export function MetricTile({
   tile,
   id,
   extraNote,
+  tooltipNote,
 }: {
   tile: Tile;
   id: MetricId;
   extraNote?: string;
+  tooltipNote?: string;
 }) {
   const def = DEF[id];
   const nm = tile.result.value === null;
   const note = tile.result.note ?? extraNote;
   return (
     <article
+      id={id}
       className="flex min-w-0 flex-col rounded-lg border border-border bg-surface p-4"
       aria-label={def.label}
     >
@@ -112,6 +115,7 @@ export function MetricTile({
             <p className="font-medium">Formula</p>
             <p>{def.formula}</p>
             <p className="mt-1 opacity-80">Period: {def.period}</p>
+            {tooltipNote ? <p className="mt-1">{tooltipNote}</p> : null}
           </TooltipContent>
         </Tooltip>
       </div>

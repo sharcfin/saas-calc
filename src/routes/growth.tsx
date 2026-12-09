@@ -70,7 +70,7 @@ function Growth() {
           </button>
         ))}
       </div>
-      <div className="mt-4 grid gap-4">
+      <div id="arrBridge" className="mt-4 grid gap-4 scroll-mt-72">
         <ChartPanel
           title={`ARR bridge, ${fmtMonthLabel(rows[start]?.month ?? "")} to ${fmtMonthLabel(rows[endIndex]?.month ?? "")}`}
           summary={`ARR moved from ${fmtMoney(bridge.begin)} to ${fmtMoney(bridge.end)}: +${fmtMoney(bridge.newArr)} new, +${fmtMoney(bridge.expansion)} expansion, -${fmtMoney(bridge.contraction)} contraction, -${fmtMoney(bridge.churn)} churn.`}
