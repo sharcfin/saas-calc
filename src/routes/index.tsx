@@ -52,12 +52,10 @@ function Landing() {
         </h2>
         <ol className="mt-3 max-w-2xl list-decimal space-y-2 pl-5 text-base leading-relaxed sm:text-lg">
           <li>
-            <span className="font-semibold">Enter your numbers:</span> monthly ARR moves, customer
-            counts, revenue and costs, spend by function and by resource class, headcount, and cash.
-            Thirteen months, typed in or imported as CSV.
+            <span className="font-semibold">Enter your numbers:</span>&nbsp;via CSV upload or field entry. Metrics are instantly calculated and visualized.&nbsp;
           </li>
           <li>
-            <span className="font-semibold">Sharc connects them:</span> retention, unit economics,
+            <span className="font-semibold">Sharc connects the dots:</span> retention, unit economics,
             burn, and runway in one view.
           </li>
           <li>
