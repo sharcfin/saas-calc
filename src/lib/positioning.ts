@@ -16,7 +16,7 @@ export const POSITIONING = {
     "Free. Private: your numbers stay in your browser. Start with our sample company or upload your own.",
   upgradeTitle: "Want to talk through your numbers and determine a longterm solution for your metrics?",
   upgradeBody:
-    "Book time to talk about SaaS finance, AI operations, or supplementing your team.",
+    "Book time to talk about SaaS finance, AI optimization, or supplementing your team.",
   bookCta: "Book time with Sheena",
   infoCta: "Send Sheena a note",
   cta: "See Sharc →",
