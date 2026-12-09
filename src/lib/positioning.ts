@@ -14,7 +14,7 @@ export const POSITIONING = {
   intro: `Every SaaS company runs on three kinds of capacity: people, AI, and systems. ${APP_NAME} shows your growth, retention, efficiency, and cash alongside the mix of capacity behind them, so finance teams can see what's possible in minutes.`,
   privacy:
     "Free. Private: your numbers stay in your browser. Start with our sample company or upload your own.",
-  upgradeTitle: "Want to talk through your numbers and determine a longterm solution for your metrics?",
+  upgradeTitle: "Ready to up-level your metrics?",
   upgradeBody:
     "Book time to talk about SaaS finance, AI optimization, or supplementing your team.",
   bookCta: "Book time with Sheena",
