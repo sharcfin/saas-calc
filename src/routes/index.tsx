@@ -150,7 +150,7 @@ function Landing() {
           </Button>
         </div>
         <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-          All rights reserved. Using the project’s contents requires approval.
+          All rights reserved. Using or reproducing the project’s prompts, code base, or outputs requires written approval.
         </p>
       </section>
     </section>
