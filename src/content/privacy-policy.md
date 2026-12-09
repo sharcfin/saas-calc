@@ -9,7 +9,7 @@ Your numbers never leave your browser. The calculator runs entirely on your devi
 
 ## Who is responsible
 
-The calculator is built by Sheena Weinberg and operated by Sharc AI, Inc. ("we"), Austin, Texas, USA. For privacy questions or requests, email security@sharc.ai.
+The calculator is built and operated by Sharc AI, Inc. ("we"), Austin, Texas, USA. For privacy questions or requests, email security@sharc.ai.
 
 The calculator is intended for users in the United States. It is not offered as a product or service to people outside the United States, and we do not target them. If you use it from another country, this policy still describes what we do with your data.
 
