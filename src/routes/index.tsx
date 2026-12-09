@@ -36,16 +36,11 @@ function Landing() {
               SaaS & AI Sharculator
             </span>
             <span className="mt-3 block text-lg font-medium text-primary sm:text-2xl">
-              Calculate and benchmark your SaaS and AI metrics with Sharc's free SaaS + AI Efficiency Calculator.
+              Instantly calculate, benchmark, and interpret SaaS & AI metrics with Sharc's free SaaS + AI Efficiency Calculator.
             </span>
           </h1>
         </div>
       </div>
-      <p className="mt-10 max-w-2xl text-xl font-medium leading-snug sm:text-2xl">
-        A free, working Sharc demo for SaaS founders, CFOs, and operators. Enter your core metrics
-        and get a board-ready read on retention, CAC payback, burn, and where to focus next.
-      </p>
-
       <section aria-labelledby="why-it-matters" className="mt-10">
         <h2 id="why-it-matters" className="text-xl font-semibold">
           Why it matters
