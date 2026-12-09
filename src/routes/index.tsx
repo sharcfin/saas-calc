@@ -41,15 +41,10 @@ function Landing() {
           </h1>
         </div>
       </div>
-      <section aria-labelledby="why-it-matters" className="mt-10">
-        <h2 id="why-it-matters" className="text-xl font-semibold">
-          Why it matters
+      <section aria-labelledby="no-login-required" className="mt-10">
+        <h2 id="no-login-required" className="text-xl font-semibold">
+          No login required.
         </h2>
-        <p className="mt-2 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-          Top-line growth can mask churn, slow CAC payback, and spending that shortens your runway.
-          Metrics read one at a time also hide expansion upside and a leaner mix of people, AI, and
-          systems. Sharc reads them together.
-        </p>
       </section>
 
       <section aria-labelledby="how-it-works" className="mt-8">
