@@ -37,7 +37,7 @@ The calculator itself sends three kinds of requests from your device. None of th
 | Anonymous usage events | Lovable's built-in analytics | The pages visited, where you came from, your country, browser, operating system and device type, time on page, page speed, errors, clicks, calculator action names (for example, `csv_imported` or `summary_downloaded`) with whether you were viewing sample data or your own, and outbound booking and note action names with their placement. No cookies, nothing stored on your device, no IP address kept, no persistent identifier. | To understand which features are used |
 | Error reports | Lovable's error reporting | The error message, technical stack trace, and page path | To find and fix bugs |
 
-If your browser sends a Global Privacy Control signal, the calculator sends no usage events. Lovable collects analytics data for us; [Lovable's privacy policy](https://lovable.dev/privacy) explains how it handles it.
+If your browser sends a Global Privacy Control signal, the calculator sends no usage events.
 
 If you choose to book a call or request information, you leave the calculator and enter your details on Reevo's booking page or information request form, which process them under their own privacy policies. The calculator never shares your figures with these tools. These optional pages receive only the details you choose to enter there and fixed campaign parameters that identify the link placement; the calculator never pre-fills them with your inputs.
 
