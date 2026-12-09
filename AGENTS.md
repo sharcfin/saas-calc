@@ -67,3 +67,4 @@ use the editor.
 - The public build method uses static teaching content in src/lib/build-method.ts and a neutral shell at /how-it-was-built; /how-i-built-it redirects 301 and is excluded from the sitemap. Why: teach a reusable process while preserving old shared links.
 - Dashboard tile columns follow available content width through the shared metric-grid rule; dense charts scroll within ChartPanel. Why: sidebar and opportunity panels must not squeeze values or chart labels on smaller screens.
 - Glossary tables use definitions.ts for formulas and glossary.ts for reads, tags and thresholds; tile IDs are metric IDs. Why: reference content and linked calculations stay aligned.
+- Public usage is a dated static snapshot in src/lib/usage-snapshot.ts of non-bot distinct visits with calculator_interaction; refresh count and query window together. Why: honest counts without a backend or browser requests.

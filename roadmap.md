@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Public usage count: homepage shows 2 recorded calculator-use visits for Dec 2 to Dec 9, 2026 from existing analytics, manually refreshed with exact query dates; no backend or new tracking, phone and desktop display and analysis link verified.
+
 - [x] Data, Privacy & Use: exposed policy before data entry, added benchmark methodology and terms at /privacy; 202 tests pass, preview build OK, 320px to 1440px navigation and preserved entries/CSV repairs verified.
 
 - [x] BS-015: Rebuilt Glossary with shared formulas, data-driven tags and sources, generated thresholds, mobile cards, metric links, and T12M gross margin tooltip (201 tests pass; 375px, 768px and 1280px verified)

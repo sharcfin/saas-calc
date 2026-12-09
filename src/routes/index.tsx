@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import iconAsset from "@/assets/baby-sharc-icon.png.asset.json";
 import { pageHead } from "@/lib/head";
 import { GITHUB_URL } from "@/lib/links";
+import { USAGE_PERIOD, USAGE_SNAPSHOT } from "@/lib/usage-snapshot";
 
 export const Route = createFileRoute("/")({
   staticData: { sitemap: true },
@@ -110,6 +111,15 @@ function Landing() {
           </Link>
         </Button>
       </div>
+
+      <aside aria-label="Recorded calculator usage" className="mt-6 text-sm leading-relaxed text-muted-foreground">
+        <p>
+          <strong className="font-semibold text-foreground tabular-nums">{USAGE_SNAPSHOT.visits}</strong>{" "}
+          recorded visits used the calculator.
+        </p>
+        <p>{USAGE_PERIOD} (UTC). Manually updated Dec 9, 2026.</p>
+        <p>Counts each visit with a successful calculator action once, including demo use. Visits with Global Privacy Control are not counted.</p>
+      </aside>
 
       <section aria-labelledby="behind-the-build" className="mt-10 border-t border-border pt-6">
         <h2 id="behind-the-build" className="text-xl font-semibold">

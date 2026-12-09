@@ -50,7 +50,7 @@ describe("published policy", () => {
   });
   it("names Sharc AI, Inc. as operator and drops personal-project wording", () => {
     const policy = read("src/content/privacy-policy.md");
-    expect(policy).toContain("built by Sheena Weinberg and operated by Sharc AI, Inc.");
+    expect(policy).toContain("built and operated by Sharc AI, Inc.");
     expect(policy).not.toMatch(/personal project|not a Sharc product|an individual/);
     expect(read("README.md")).not.toMatch(/personal project|not a Sharc product/);
   });
