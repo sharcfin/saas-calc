@@ -106,7 +106,7 @@ export function AppShell({ children }: { children: ReactNode }) {
                 <span className="min-w-0 max-w-64">
                   <span className="block text-sm font-semibold">Sharc</span>
                   <span className="block text-xs leading-snug text-muted-foreground">
-                    SaaS + AI Efficiency Calculator
+                    SaaS Metrics Dashboard
                   </span>
                 </span>
               </>
