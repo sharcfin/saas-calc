@@ -60,7 +60,7 @@ function Landing() {
             burn, and runway in one view.
           </li>
           <li>
-            <span className="font-semibold">Take it to the room:</span> a benchmarked and actionable
+            <span className="font-semibold">Review and take action:</span> a benchmarked and actionable
             summary ready for your next board or budget discussion.
           </li>
         </ol>
