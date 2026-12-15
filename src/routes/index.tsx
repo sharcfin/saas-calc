@@ -33,7 +33,7 @@ function Landing() {
         />
         <div className="min-w-0">
           <h1 className="font-semibold">
-            <span className="block text-4xl leading-[1.08] sm:text-6xl">SaaS & AI Sharculator</span>
+            <span className="block text-4xl leading-[1.08] sm:text-6xl">SaaS Metrics Dashboard</span>
             <span className="mt-3 block text-lg font-medium text-primary sm:text-2xl">
               Instantly calculate, benchmark, and interpret SaaS & AI metrics with Sharc's free SaaS
               + AI Efficiency Calculator.
