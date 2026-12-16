@@ -1,7 +1,7 @@
 # Data and Security Policy
 
 **Sheena's SaaS + AI Efficiency Calculator**
-Version 1.6 · Effective December 3, 2026 · Applies to www.saascalc.sheenaweinberg.com and the calculator's public source code.
+Version 1.6 · Effective December 3, 2026 · Applies to www.calc.sharc.ai and the calculator's public source code.
 
 ## Summary
 
