@@ -4,6 +4,8 @@ Semantic versioning. Any formula change is a major version with a note on what c
 
 ## 1.0.0 (unreleased)
 
+- Removed the public usage counter at the owner’s request; Google Analytics remains connected and financial calculations stay browser-only.
+
 - Google Analytics: explicit worldwide consent, changeable cookie settings, GPC protection and closed dashboard action properties. Financial data stays in the browser. Policy v1.7 records the new Google data flow.
 
 - Privacy policy: the policy now applies to www.calc.sharc.ai, the address the site is served from, instead of www.saascalc.sheenaweinberg.com.

@@ -1,6 +1,6 @@
 # Roadmap
 
-- [ ] Live public usage count: replaces static snapshot; waits on approval for shared Lovable Cloud count storage, separate from financial inputs and consent-gated.
+- [x] Public counter canceled at Sheena’s request. Remove the dated homepage count; no Lovable Cloud activation. Google Analytics stays connected.
 
 - [x] Usage snapshot refreshed to December 9 to 16, 2026: 0 recorded successful-action visits, excluding the 2 entry-only visits; labeled as a dated snapshot.
 
