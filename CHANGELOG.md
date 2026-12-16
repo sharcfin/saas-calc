@@ -4,6 +4,8 @@ Semantic versioning. Any formula change is a major version with a note on what c
 
 ## 1.0.0 (unreleased)
 
+- Shared-link card: pasting a link now shows "Sharc SaaS Metrics Dashboard" instead of the old product name, in the page title, the site name, the image description, the Overview intro and the board summary subtitle. The share image was rebuilt at 1200x630 with the shark icon, "Sharc", "SaaS Metrics Dashboard", and the tagline "Calculate, benchmark, and interpret SaaS & AI metrics".
+
 - BS-015: rebuilt the Glossary with section tables and phone cards, metric tile links, shared formulas, data-driven benchmark tags and attribution, all shared opportunity thresholds, and no Company field. Gross margin's formula tooltip now includes its T12M value and any partial-period note. Additional benchmark figures remain pending reports and permission.
 
 - Homepage metadata: the browser tab title is now "Sharc | Find where your SaaS growth is leaking" and the description matches the landing copy, so the preview, search results and link previews agree with the page. A test pins the title and description.

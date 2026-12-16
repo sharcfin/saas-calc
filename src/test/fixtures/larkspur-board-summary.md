@@ -1,6 +1,6 @@
 # Larkspur: Board summary
 
-Period: Jan 2026 to Dec 2026 · ARR stage: $5M–$20M. Prepared December 1, 2026 with Sheena's SaaS + AI Efficiency Calculator; benchmarks: hidden.
+Period: Jan 2026 to Dec 2026 · ARR stage: $5M–$20M. Prepared December 1, 2026 with Sharc SaaS Metrics Dashboard; benchmarks: hidden.
 
 ## Highlights
 

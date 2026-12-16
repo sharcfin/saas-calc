@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Shared-link card refresh: the card now reads "Sharc SaaS Metrics Dashboard" with a new share image, matching the app header; 204 tests pass, preview build OK, local preview HTML and image verified.
+
 - [x] Public usage count: homepage shows 2 recorded calculator-use visits for Dec 2 to Dec 9, 2026 from existing analytics, manually refreshed with exact query dates; no backend or new tracking, phone and desktop display and analysis link verified.
 
 - [x] Data, Privacy & Use: exposed policy before data entry, added benchmark methodology and terms at /privacy; 202 tests pass, preview build OK, 320px to 1440px navigation and preserved entries/CSV repairs verified.
