@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Google Analytics: linked connection, worldwide consent controls, policy v1.7, withdrawal and phone checks; 208 tests pass.
+- [ ] Google Analytics live collection: waits on publishing approval and a consented live visit. Owner should keep enhanced history page changes on and disable form interactions and site search in the Google data stream.
+
 - [x] Search address alignment: canonical, shared-link, sitemap and crawler addresses use https://www.calc.sharc.ai, published December 16, 2026; the address is verified in Google Search Console and its sitemap is submitted.
 - [x] Privacy policy: the policy's applicable address now reads www.calc.sharc.ai.
 - [x] Shared-link card refresh: the card now reads "Sharc SaaS Metrics Dashboard" with a new share image, matching the app header; 204 tests pass, preview build OK, local preview HTML and image verified.

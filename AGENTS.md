@@ -58,8 +58,8 @@ use the editor.
 
 - CSV import rejects files that would yield wrong numbers (missing required columns, duplicate months, blank required cells); only optional columns default to 0, with a note. Why: a confident wrong number costs more than an error message.
 - Rejected CSV repairs stay in component memory and pass through the existing parseCsv validator before replacing company data. Why: editing cannot bypass import rules or send inputs off-device.
-- Device storage is limited to the saic: localStorage keys; add no cookies or other storage without revisiting BS-008. Why: strictly necessary storage needs no EU consent.
-- Fonts are self-hosted and no page loads third-party resources; security headers live in src/lib/security-headers.ts. Why: no visitor IP transfers and a same-origin CSP.
+- Calculator storage uses saic: keys; consent storage and Google cookies require worldwide acceptance. Why: approved BS-008 exception.
+- Fonts are self-hosted; only consented Google Analytics may load third-party scripts; security headers live in src/lib/security-headers.ts. Why: no visitor IP transfers and a same-origin CSP.
 - The policy text lives only in src/content/privacy-policy.md; SECURITY.md is its reporting section, checked by a test. Why: one source for published privacy claims.
 
 - The calculator is owned and operated by Sharc AI, Inc. and presented under Sheena Weinberg's name: calls to action book time with Sheena, and no Sharc sales path or sharc.ai link appears in the app. Why: owner decision on December 3, 2026 (company ownership for IP and liability, personal presentation).
@@ -68,3 +68,5 @@ use the editor.
 - Dashboard tile columns follow available content width through the shared metric-grid rule; dense charts scroll within ChartPanel. Why: sidebar and opportunity panels must not squeeze values or chart labels on smaller screens.
 - Glossary tables use definitions.ts for formulas and glossary.ts for reads, tags and thresholds; tile IDs are metric IDs. Why: reference content and linked calculations stay aligned.
 - Public usage is a dated static snapshot in src/lib/usage-snapshot.ts of non-bot distinct visits with calculator_interaction; refresh count and query window together. Why: honest counts without a backend or browser requests.
+
+- Use consent.ts for Google consent, closed event schemas for actions, and enhanced history measurement for page views. Why: private inputs, no duplicate views.

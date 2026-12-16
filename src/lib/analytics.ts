@@ -1,3 +1,4 @@
+import { googleEvent } from "./google-analytics";
 /**
  * The only way the app sends its own analytics events. Sends nothing when the visitor's
  * browser sends Global Privacy Control. Properties must be action enums and sample-status
@@ -8,4 +9,5 @@ export function track(event: string, properties?: Record<string, string | boolea
   if ((navigator as Navigator & { globalPrivacyControl?: boolean }).globalPrivacyControl === true)
     return;
   window.__lovableEvents?.track?.(event, properties);
+  googleEvent(event, properties ?? {});
 }

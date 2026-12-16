@@ -15,9 +15,9 @@ describe("published policy", () => {
       .trim();
     expect(read("SECURITY.md")).toBe(`# Security Policy\n\n${section}\n`);
   });
-  it("is version 1.6, dated December 3, 2026, and has no em dashes", () => {
+  it("is version 1.7, dated December 16, 2026, and has no em dashes", () => {
     const policy = read("src/content/privacy-policy.md");
-    expect(policy).toContain("Version 1.6 · Effective December 3, 2026");
+    expect(policy).toContain("Version 1.7 · Effective December 16, 2026");
     expect(policy).not.toContain("\u2014");
   });
   it("has no bracketed placeholders", () => {
@@ -57,10 +57,10 @@ describe("published policy", () => {
   it("states the cookie and anonymous usage data wording", () => {
     const policy = read("src/content/privacy-policy.md");
     expect(policy).toContain(
-      "The calculator itself sets no cookies. Our hosting provider sets one strictly necessary cookie to deliver the site securely.",
+      "Our hosting provider sets one strictly necessary cookie.",
     );
     expect(policy).toContain(
-      "anonymous usage and performance data, such as pages viewed, referrer, country, and device type, with no cookies or persistent identifiers",
+      "Google Analytics does not load before you accept.",
     );
   });
 });

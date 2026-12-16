@@ -1,11 +1,11 @@
 # Data and Security Policy
 
 **Sheena's SaaS + AI Efficiency Calculator**
-Version 1.6 · Effective December 3, 2026 · Applies to www.calc.sharc.ai and the calculator's public source code.
+Version 1.7 · Effective December 16, 2026 · Applies to www.calc.sharc.ai and the calculator's public source code.
 
 ## Summary
 
-Your numbers never leave your browser. The calculator runs entirely on your device: there is no account, no server-side database, and no upload of the figures you enter or import. We collect anonymous usage and performance data, such as pages viewed, referrer, country, and device type, with no cookies or persistent identifiers. It never includes your figures, company name, or file contents. You can erase everything the calculator stores at any time.
+Your numbers never leave your browser. The calculator runs entirely on your device: there is no account, no server-side database, and no upload of the figures you enter or import. Lovable counts basic visits without cookies or identifying you. With your consent, Google Analytics also measures page visits and dashboard actions using analytics cookies. It never includes your figures, company name, or file contents. You can erase everything the calculator stores at any time.
 
 ## Who is responsible
 
@@ -25,23 +25,28 @@ Everything you enter is stored in your browser's local storage on your own devic
 | Settings: ARR stage, selected sample company, theme, intro preference, Sharc prompt dismissals | Your browser's local storage | You | Until you clear your browser storage |
 | Board summary and CSV exports | Generated in your browser and saved wherever you choose | You, and anyone you share the file with | Under your control |
 
-The calculator itself sets no cookies. Our hosting provider sets one strictly necessary cookie to deliver the site securely. Local storage is used only to keep the data and settings you entered, which the tool needs in order to work. The hosting cookie makes sure every page you load comes from the same version of the site. It holds no information about you and expires within 7 days.
+Our hosting provider sets one strictly necessary cookie. It makes sure every page you load comes from the same version of the site. It holds no information about you and expires within 7 days. Local storage keeps your calculator entries and settings and saves your analytics choice. After you accept analytics, Google may set first-party `_ga` and `_ga_*` cookies to distinguish browsers and sessions. We configure their lifetime to 12 months, subject to browser limits.
 
 ## What leaves your browser
 
-The calculator itself sends three kinds of requests from your device. None of them contain your figures, company name, or file contents.
+The calculator itself sends the following kinds of requests from your device. None of them contain your figures, company name, or file contents.
 
 | What | Sent to | Contains | Why |
 | --- | --- | --- | --- |
 | Page requests | Our hosting provider, Lovable | Standard web request data: the page requested, your IP address, browser type | To deliver the site and keep it secure |
 | Anonymous usage events | Lovable's built-in analytics | The pages visited, where you came from, your country, browser, operating system and device type, time on page, page speed, errors, clicks, calculator action names (for example, `csv_imported` or `summary_downloaded`) with whether you were viewing sample data or your own, and outbound booking and note action names with their placement. No cookies, nothing stored on your device, no IP address kept, no persistent identifier. | To understand which features are used |
+| Consented analytics | Google Analytics | Page visits, browser and device details, referrer, approximate location, and fixed dashboard action names with sample-status booleans. Analytics cookie identifiers distinguish browsers and sessions. No financial inputs, company names, CSV contents or summary text. | To understand which pages attract visitors and how the dashboard is used |
 | Error reports | Lovable's error reporting | The error message, technical stack trace, and page path | To find and fix bugs |
 
-If your browser sends a Global Privacy Control signal, the calculator sends no usage events.
+We ask every visitor before enabling optional analytics. We record clicks and other actions only after you accept. If your browser sends a Global Privacy Control signal, we never record them. Google Analytics does not load before you accept. You can change your choice through **Cookie settings** on every page. Your choice is saved in your browser for 6 months after you reject and 12 months after you accept.
+
+We count basic visit statistics for every visitor, whatever you choose on our cookie banner: pages visited, time on page, page speed and errors. This uses no cookies and doesn't identify you. Lovable's analytics stores nothing on your device, doesn't keep IP addresses and doesn't identify visitors. It also records referrer, country, browser, operating system and device type. After acceptance it records clicks and the fixed calculator and outbound action events listed above. Lovable collects this data for us. [Lovable's privacy policy](https://lovable.dev/privacy) explains how it handles it.
+
+Google receives consented usage data and processes it as described in [Google's privacy policy](https://policies.google.com/privacy) and [Google Analytics' data safeguards](https://support.google.com/analytics/answer/6004245). Google Analytics retention depends on the settings of our Google Analytics property; we have not verified those settings here.
 
 If you choose to book a call or request information, you leave the calculator and enter your details on Reevo's booking page or information request form, which process them under their own privacy policies. The calculator never shares your figures with these tools. These optional pages receive only the details you choose to enter there and fixed campaign parameters that identify the link placement; the calculator never pre-fills them with your inputs.
 
-Fonts and all other site files are served from our own domain. Links to the booking page, the contact form, and GitHub take you to those sites, which have their own policies.
+Fonts and calculator files are self-hosted. After analytics consent, the Google tag loads from Google and sends measurement requests to Google. Links to the booking page, the contact form, and GitHub take you to those sites, which have their own policies.
 
 ## What we never do
 
@@ -57,6 +62,7 @@ For visitors in the European Economic Area, the United Kingdom, and Switzerland:
 
 - **Hosting, security, and error reports:** our legitimate interest in delivering a working, secure site.
 - **Anonymous usage events:** our legitimate interest in understanding which features are useful, limited to cookie-free events with no stored identifiers.
+- **Optional analytics cookies and actions:** your consent, which you may withdraw in Cookie settings.
 - **Data you enter:** stays on your device; we do not process it.
 
 ## Retention
@@ -84,7 +90,7 @@ Depending on where you live, you may have the right to access, correct, delete, 
 
 | Area | Practice |
 | --- | --- |
-| Architecture | No backend, database, user accounts, or API keys. With nothing stored on a server, there is no central store of user data to breach. |
+| Architecture | No backend, database or user accounts for financial inputs. Google Analytics uses a public measurement ID, not a private API key. With nothing stored on a server, there is no central store of user data to breach. |
 | Transport | The site is served only over HTTPS, with strict transport security, clickjacking protection, and a restrictive content security policy. |
 | Code transparency | The full source code is public on [GitHub](https://github.com/sharcfin/baby-sharc) so anyone can verify these claims. The code is source-available, all rights reserved; reuse requires written approval. |
 | Calculation integrity | Every metric is a documented formula, tested against independently computed expected values for three sample companies. Tests run automatically on every code change. |
@@ -98,6 +104,7 @@ Depending on where you live, you may have the right to access, correct, delete, 
 | Provider | Role | What it receives |
 | --- | --- | --- |
 | [Lovable](https://lovable.dev) | Hosting, cookie-free usage analytics, error reporting | Page requests, anonymous action events, error messages |
+| [Google](https://policies.google.com/privacy) | Consented page and dashboard analytics | Usage data and analytics cookie identifiers, never financial inputs |
 | [GitHub](https://github.com) | Public source code hosting | Nothing from the calculator; only visitors who open the repository |
 | [Reevo](https://reevo.ai) | Booking time with Sheena and contact requests, used only if you choose to book or request | Only the details you enter on its separate booking page or form; nothing from the calculator |
 

@@ -1,3 +1,4 @@
+import { CookieSettingsButton } from "@/components/AnalyticsConsent";
 import { track } from "@/lib/analytics";
 import { Link, useLocation } from "@tanstack/react-router";
 import { ArrowRight, Moon, Sun } from "lucide-react";
@@ -277,6 +278,8 @@ export function AppShell({ children }: { children: ReactNode }) {
             <p className="mb-1">{POSITIONING.usOnly}</p>
             {!isLanding && !isBuildMethod ? <p>{benchmarkDisclaimer(SHOW_BENCHMARKS)}</p> : null}
             <p className="mt-1 flex flex-wrap items-center gap-2">
+              <CookieSettingsButton />
+              <span aria-hidden="true">·</span>
               <Link
                 to="/privacy"
                 className="underline decoration-border underline-offset-4 hover:text-foreground"
