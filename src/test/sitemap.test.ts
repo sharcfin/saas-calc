@@ -30,17 +30,17 @@ describe("Public sitemap", () => {
 
   it("uses the custom public domain without invented lastmod dates", () => {
     const xml = sitemapXML(
-      "https://www.saascalc.sheenaweinberg.com",
+      "https://www.calc.sharc.ai",
       sitemapStaticPaths(router).map((path) => ({ path })),
     );
-    expect(xml).toContain("<loc>https://www.saascalc.sheenaweinberg.com/about</loc>");
+    expect(xml).toContain("<loc>https://www.calc.sharc.ai/about</loc>");
     expect(xml).not.toContain("<lastmod>");
     const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
     expect(urls.length).toBe(13);
     expect(
       urls.every(
         (url) =>
-          url !== undefined && new URL(url).origin === "https://www.saascalc.sheenaweinberg.com",
+          url !== undefined && new URL(url).origin === "https://www.calc.sharc.ai",
       ),
     ).toBe(true);
   });
@@ -70,7 +70,7 @@ describe("Public sitemap", () => {
 
   it("rejects query strings and external paths", () => {
     expect(() =>
-      sitemapXML("https://www.saascalc.sheenaweinberg.com", [{ path: "//example.com" }]),
+      sitemapXML("https://www.calc.sharc.ai", [{ path: "//example.com" }]),
     ).toThrow("Invalid sitemap path");
     expect(
       sitemapPathForLocation(

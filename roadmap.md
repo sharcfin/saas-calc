@@ -1,5 +1,6 @@
 # Roadmap
 
+- [ ] Search address alignment: code uses https://www.calc.sharc.ai everywhere (204 tests pass); waiting on publish approval, then Search Console verification and sitemap submission.
 - [x] Shared-link card refresh: the card now reads "Sharc SaaS Metrics Dashboard" with a new share image, matching the app header; 204 tests pass, preview build OK, local preview HTML and image verified.
 
 - [x] Public usage count: homepage shows 2 recorded calculator-use visits for Dec 2 to Dec 9, 2026 from existing analytics, manually refreshed with exact query dates; no backend or new tracking, phone and desktop display and analysis link verified.

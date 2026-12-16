@@ -2,7 +2,7 @@
 
 ![test](https://github.com/sharcfin/baby-sharc/actions/workflows/test.yml/badge.svg)
 
-Turn 12 months of SaaS operating data into the ARR bridge, retention, unit economics, efficiency, and resource-mix metrics, each with a plain-language read. Live: https://www.saascalc.sheenaweinberg.com.
+Turn 12 months of SaaS operating data into the ARR bridge, retention, unit economics, efficiency, and resource-mix metrics, each with a plain-language read. Live: https://www.calc.sharc.ai.
 
 ![Overview](public/og-image.png)
 
@@ -27,7 +27,7 @@ Built by Sheena Weinberg and operated by Sharc AI, Inc. [Book time with Sheena](
 
 ## Privacy
 
-Runs entirely in the browser. Your numbers never leave your browser. Full policy: [www.saascalc.sheenaweinberg.com/privacy](https://www.saascalc.sheenaweinberg.com/privacy). Security reports: see [SECURITY.md](SECURITY.md).
+Runs entirely in the browser. Your numbers never leave your browser. Full policy: [www.calc.sharc.ai/privacy](https://www.calc.sharc.ai/privacy). Security reports: see [SECURITY.md](SECURITY.md).
 
 ## Built with
 

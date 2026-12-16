@@ -85,7 +85,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "author", content: "Sheena Weinberg" },
-      { name: "google-site-verification", content: "NSLMeBZ_66q9aHDrnJlCHk5YEXhtTrCRWjLRn2vTC-8" },
+      { name: "google-site-verification", content: "BfOS3_Fq_rkq08GISWXdC-srIzy42QqwJ_QVQZrb--g" },
       { property: "og:site_name", content: APP_NAME },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
