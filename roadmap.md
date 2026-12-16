@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Usage snapshot refreshed to December 9 to 16, 2026: 0 recorded successful-action visits, excluding the 2 entry-only visits; labeled as a dated snapshot.
+
 - [x] Google Analytics: linked connection, worldwide consent controls, policy v1.7, withdrawal and phone checks; 208 tests pass.
 - [ ] Google Analytics live collection: waits on publishing approval and a consented live visit. Owner should keep enhanced history page changes on and disable form interactions and site search in the Google data stream.
 

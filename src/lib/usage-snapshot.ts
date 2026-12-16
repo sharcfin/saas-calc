@@ -7,9 +7,9 @@
  * are not recorded. This is a dated snapshot, not a live or lifetime total.
  */
 export const USAGE_SNAPSHOT = {
-  visits: 2,
-  from: "2026-12-02T22:40:08Z",
-  to: "2026-12-09T22:40:08Z",
+  visits: 0,
+  from: "2026-12-09T18:24:31Z",
+  to: "2026-12-16T18:24:31Z",
   event: "project.calculator_interaction",
 } as const;
 

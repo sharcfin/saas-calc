@@ -117,7 +117,8 @@ function Landing() {
           <strong className="font-semibold text-foreground tabular-nums">{USAGE_SNAPSHOT.visits}</strong>{" "}
           recorded visits used the calculator.
         </p>
-        <p>{USAGE_PERIOD} (UTC).&nbsp;</p>
+        <p>{USAGE_PERIOD} (UTC).</p>
+        <p>Dated snapshot, not a live or lifetime total.</p>
         <p>Counts each visit with a successful calculator action once, including demo use. Visits with Global Privacy Control are not counted.</p>
       </aside>
 
