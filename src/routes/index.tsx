@@ -146,8 +146,7 @@ function Landing() {
           </Button>
         </div>
         <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-          All rights reserved. Using or reproducing the project’s prompts, code base, or outputs
-          requires written approval.
+          © 2026 Sheena Weinberg, Sharc. All rights reserved. Use requires prior written approval and written credit to Sheena Weinberg and Sharc.
         </p>
       </section>
     </section>
