@@ -36,8 +36,7 @@ function Landing() {
               SaaS Metrics Dashboard
             </span>
             <span className="mt-3 block text-lg font-medium text-primary sm:text-2xl">
-              Instantly calculate, benchmark, and interpret SaaS & AI metrics with Sharc's free SaaS
-              + AI Efficiency Calculator.
+              Instantly calculate, benchmark, and interpret SaaS & AI metrics with Sharc.
             </span>
           </h1>
         </div>
