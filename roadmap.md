@@ -1,5 +1,7 @@
 # Roadmap
 
+- [ ] Optional email results: reuse the Board summary; waits on choice of visitor email app versus direct sending. Direct sending also requires sender-domain setup and explicit result-sharing consent.
+
 - [x] Public counter canceled at Sheena’s request. Remove the dated homepage count; no Lovable Cloud activation. Google Analytics stays connected.
 
 - [x] Usage snapshot refreshed to December 9 to 16, 2026: 0 recorded successful-action visits, excluding the 2 entry-only visits; labeled as a dated snapshot.
