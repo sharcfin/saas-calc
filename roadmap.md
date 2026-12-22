@@ -1,6 +1,6 @@
 # Roadmap
 
-- [ ] Optional email results: reuse the Board summary; waits on choice of visitor email app versus direct sending. Direct sending also requires sender-domain setup and explicit result-sharing consent.
+- [ ] Optional email results: visitors fill out an email form and explicitly send the Board summary through Resend with a private server-side secret. RESEND_API_KEY is saved; implementation and delivery checks wait on a sender address from an already verified Resend domain. Keep the tool ungated and update privacy claims for this opt-in exception.
 
 - [x] Public counter canceled at Sheena’s request. Remove the dated homepage count; no Lovable Cloud activation. Google Analytics stays connected.
 
