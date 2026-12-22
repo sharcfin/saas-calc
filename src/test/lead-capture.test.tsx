@@ -73,7 +73,9 @@ function renderSummary() {
   if (!Summary) throw new Error("Summary route has no component");
   render(
     <AppStateProvider>
-      <Summary />
+      <TestRouterContext>
+        <Summary />
+      </TestRouterContext>
     </AppStateProvider>,
   );
 }
@@ -178,7 +180,9 @@ describe("BS-009 Sharc lead capture", () => {
     if (!Summary) throw new Error("Summary route has no component");
     const view = render(
       <AppStateProvider>
-        <Summary />
+        <TestRouterContext>
+          <Summary />
+        </TestRouterContext>
       </AppStateProvider>,
     );
     fireEvent.click(screen.getByRole("button", { name: /^Copy$/ }));
@@ -193,7 +197,9 @@ describe("BS-009 Sharc lead capture", () => {
     );
     view.rerender(
       <AppStateProvider>
-        <Summary />
+        <TestRouterContext>
+          <Summary />
+        </TestRouterContext>
       </AppStateProvider>,
     );
     fireEvent.click(screen.getByRole("button", { name: /^Copy$/ }));

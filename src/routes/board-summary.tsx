@@ -12,13 +12,14 @@ import {
   CONTACT_LEAD_CAPTURE_READY,
 } from "@/lib/positioning";
 import { useAppState } from "@/state/app-state";
+import { EmailResults } from "@/components/calc/EmailResults";
 
 export const Route = createFileRoute("/board-summary")({
   staticData: { sitemap: true },
   head: () =>
     pageHead(
       "Board summary",
-      "A deterministic, MD&A-style board narrative built from every metric read. Copy, download as Markdown, or print to PDF.",
+      "A deterministic, MD&A-style board narrative built from every metric read. Copy, download, print, or optionally email your results.",
       "/board-summary",
     ),
   component: BoardSummaryPage,
@@ -81,7 +82,7 @@ function BoardSummaryPage() {
       <div className="no-print">
         <PageHeader
           title="Board summary"
-          intro="Every sentence traces to a metric and a formula. Same inputs, same text. Nothing is saved or sent."
+          intro="Every sentence traces to a metric and a formula. Same inputs, same text. Results stay in your browser unless you choose Email results."
         />
         <div className="mb-6 flex flex-wrap gap-2">
           <button type="button" className={btn} onClick={() => void copy()}>
@@ -103,6 +104,7 @@ function BoardSummaryPage() {
           >
             Print to PDF
           </button>
+          <EmailResults summary={md} />
         </div>
         {summaryPromptVisible ? (
           <ConfiguredSharcPrompt

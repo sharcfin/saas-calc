@@ -35,7 +35,7 @@ use the editor.
 
 - Keep /privacy as the combined policy, benchmark methodology and use page; render the existing policy Markdown unchanged, and open the Inputs policy link in a new tab so unsaved import repairs survive.
 
-- v1 is browser-only: no backend, database or API keys. User inputs live in localStorage via `src/state/app-state.tsx`. Why: numbers never leave the user's device.
+- Keep financial calculations and inputs browser-only; allow only consented summary emails through server-only Resend with signed recipient verification. No email payloads in storage, analytics or diagnostics. Why: private, opt-in sharing.
 - All metric math lives in `src/lib/metrics.ts` (pure, one function per metric); formula text lives only in `src/lib/definitions.ts`. Why: one auditable source.
 - Label partial trailing results in the metric engine, and aggregate-only results in the report; preserve annualized notes through derived metrics. Why: tiles and exports use the same period semantics.
 - `docs/glossary.md` and `src/test/fixtures/larkspur-board-summary.md` are generated from the code and checked by tests; update them deliberately when formulas or read templates change. Why: word-for-word match.

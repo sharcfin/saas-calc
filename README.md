@@ -27,7 +27,7 @@ Built by Sheena Weinberg and operated by Sharc AI, Inc. [Book time with Sheena](
 
 ## Privacy
 
-Runs entirely in the browser. Your numbers never leave your browser. Full policy: [www.calc.sharc.ai/privacy](https://www.calc.sharc.ai/privacy). Security reports: see [SECURITY.md](SECURITY.md).
+Calculations and entries stay in the browser. Optional Email results sends the reviewed Board summary and verified recipient address through Resend; no CSV file or input dataset is uploaded. Full policy: [www.calc.sharc.ai/privacy](https://www.calc.sharc.ai/privacy). Security reports: see [SECURITY.md](SECURITY.md).
 
 ## Built with
 

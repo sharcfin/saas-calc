@@ -12,7 +12,7 @@ export const Route = createFileRoute("/retention")({
   head: () =>
     pageHead(
       "NRR Calculator: Net Revenue Retention, GRR and Churn",
-      "Free NRR calculator for SaaS. Get net revenue retention, gross revenue retention, and logo churn from 12 months of data, with a monthly trend. Your numbers stay in your browser.",
+      "Free NRR calculator for SaaS. Get net revenue retention, gross revenue retention, and logo churn from 12 months of data, with a monthly trend. Calculations run in your browser.",
       "/retention",
     ),
   component: Retention,

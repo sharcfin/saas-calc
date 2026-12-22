@@ -82,9 +82,10 @@ function About() {
 
       <Section title="Your data">
         <p>
-          Everything runs in your browser. Your numbers never leave your browser. What you type is
-          stored on this device and never uploaded, so there is no server to read it and no account
-          to sign up for. Clearing your browser data clears the tool's memory of it.
+          Calculations run in your browser and entries stay on this device. If you choose Email
+          results, your Board summary and verified email address are sent through the dashboard and
+          Resend for delivery. No account or email is required to use the calculator. Clearing your
+          browser data clears the tool's local memory.
         </p>
       </Section>
 

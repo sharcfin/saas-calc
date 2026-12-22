@@ -1,6 +1,6 @@
 # Roadmap
 
-- [ ] Optional email results: visitors fill out an email form and explicitly send the Board summary through Resend with a private server-side secret. RESEND_API_KEY is saved; implementation and delivery checks wait on a sender address from an already verified Resend domain. Keep the tool ungated and update privacy claims for this opt-in exception.
+- [x] Optional email results: Board summary form, explicit consent and recipient verification through Resend from sheena@sharc.ai. Verification codes expire after 10 minutes and bind the reviewed summary. Resend accepted approved verification and sample-results test emails; desktop and phone checks pass. Policy v1.8 records the opt-in exception. Ready to publish; inbox receipt remains unconfirmed.
 
 - [x] Public counter canceled at Sheena’s request. Remove the dated homepage count; no Lovable Cloud activation. Google Analytics stays connected.
 

@@ -64,7 +64,9 @@ describe("Calculator analytics privacy", () => {
     if (!Summary) throw new Error("Summary route has no component");
     render(
       <AppStateProvider>
-        <Summary />
+        <TestRouterContext>
+          <Summary />
+        </TestRouterContext>
       </AppStateProvider>,
     );
     fireEvent.click(screen.getByRole("button", { name: /^Copy$/ }));
@@ -88,7 +90,9 @@ describe("Calculator analytics privacy", () => {
     if (!Summary) throw new Error("Summary route has no component");
     render(
       <AppStateProvider>
-        <Summary />
+        <TestRouterContext>
+          <Summary />
+        </TestRouterContext>
       </AppStateProvider>,
     );
     fireEvent.click(screen.getByRole("button", { name: /^Copy$/ }));

@@ -32,7 +32,9 @@ function Landing() {
         />
         <div className="min-w-0">
           <h1 className="font-semibold">
-            <span className="block text-4xl leading-[1.08] sm:text-6xl">SaaS Metrics Dashboard</span>
+            <span className="block text-4xl leading-[1.08] sm:text-6xl">
+              SaaS Metrics Dashboard
+            </span>
             <span className="mt-3 block text-lg font-medium text-primary sm:text-2xl">
               Instantly calculate, benchmark, and interpret SaaS & AI metrics with Sharc's free SaaS
               + AI Efficiency Calculator.
@@ -52,15 +54,16 @@ function Landing() {
         </h2>
         <ol className="mt-3 max-w-2xl list-decimal space-y-2 pl-5 text-base leading-relaxed sm:text-lg">
           <li>
-            <span className="font-semibold">Enter your numbers:</span>&nbsp;via CSV upload or field entry. Metrics are instantly calculated and visualized.&nbsp;
+            <span className="font-semibold">Enter your numbers:</span>&nbsp;via CSV upload or field
+            entry. Metrics are instantly calculated and visualized.&nbsp;
           </li>
           <li>
-            <span className="font-semibold">Sharc connects the dots:</span> retention, unit economics,
-            burn, and runway in one view.
+            <span className="font-semibold">Sharc connects the dots:</span> retention, unit
+            economics, burn, and runway in one view.
           </li>
           <li>
-            <span className="font-semibold">Review and take action:</span> a benchmarked and actionable
-            summary ready for your next board or budget discussion.
+            <span className="font-semibold">Review and take action:</span> a benchmarked and
+            actionable summary ready for your next board or budget discussion.
           </li>
         </ol>
       </section>
@@ -77,7 +80,8 @@ function Landing() {
       </section>
 
       <p className="mt-8 max-w-2xl text-base font-medium leading-relaxed sm:text-lg">
-        Free and anonymous. Your numbers stay in your browser.{" "}
+        Free to use without an account or email. Calculations stay in your browser. Optional results
+        emails require your approval.{" "}
         <Link to="/privacy" className="text-primary underline underline-offset-4">
           Data &amp; Privacy
         </Link>
@@ -110,7 +114,6 @@ function Landing() {
           </Link>
         </Button>
       </div>
-
 
       <section aria-labelledby="behind-the-build" className="mt-10 border-t border-border pt-6">
         <h2 id="behind-the-build" className="text-xl font-semibold">
@@ -146,16 +149,12 @@ function Landing() {
           </Button>
         </div>
         <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-          © 2026 Sheena Weinberg, Sharc AI, Inc. All rights reserved.
-
-
-          Using, reproducing, adapting, or distributing any part of this project, including its prompts, code base, and outputs, requires prior written approval from Sheena Weinberg. All approved use must include the following written credit, displayed clearly wherever the material appears:
-
-
-          "Created by Sheena Weinberg, Sharc (sharc.ai). Used with permission."
-
-
-          Approval and credit are both required. Requests: sheena@sharc.ai
+          © 2026 Sheena Weinberg, Sharc AI, Inc. All rights reserved. Using, reproducing, adapting,
+          or distributing any part of this project, including its prompts, code base, and outputs,
+          requires prior written approval from Sheena Weinberg. All approved use must include the
+          following written credit, displayed clearly wherever the material appears: "Created by
+          Sheena Weinberg, Sharc (sharc.ai). Used with permission." Approval and credit are both
+          required. Requests: sheena@sharc.ai
         </p>
       </section>
     </section>

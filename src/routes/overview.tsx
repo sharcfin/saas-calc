@@ -39,8 +39,8 @@ function Overview() {
           <div className="flex min-w-0 flex-col gap-3">
             <p className="text-sm">
               <span className="font-semibold">Showing sample company: {dataset.companyName}.</span>{" "}
-              {getSample(sampleId).blurb} Replace it with your own numbers; they never leave your
-              browser.
+              {getSample(sampleId).blurb} Replace it with your own numbers; calculations stay in
+              your browser. Results are shared only if you choose Email results.
             </p>
             <SampleSwitcher />
           </div>

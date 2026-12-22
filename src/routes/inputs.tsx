@@ -197,10 +197,12 @@ function Inputs() {
     <>
       <PageHeader
         title="Inputs"
-        intro="Monthly, in USD. Enter 13 months so the first quarter has prior-period S&M. Losses are positive numbers. Everything stays in this browser."
+        intro="Monthly, in USD. Enter 13 months so the first quarter has prior-period S&M. Losses are positive numbers. Entries and calculations stay in this browser."
       />
       <p className="mb-4 text-sm text-muted-foreground">
-        Your financial inputs and CSV contents stay in this browser.{" "}
+        Your financial inputs and CSV contents stay in this browser. You can optionally email
+        calculated results from Board summary; only then are the summary and email address sent for
+        delivery.{" "}
         <Link
           to="/privacy"
           target="_blank"

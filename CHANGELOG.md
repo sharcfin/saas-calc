@@ -4,6 +4,8 @@ Semantic versioning. Any formula change is a major version with a note on what c
 
 ## 1.0.0 (unreleased)
 
+- Optional Board summary emails through Resend from sheena@sharc.ai, with explicit sharing consent, recipient verification, expiring summary-bound tickets and idempotent sending. No CSV uploads or financial database. Policy v1.8 explains the optional sharing exception.
+
 - Removed the public usage counter at the owner’s request; Google Analytics remains connected and financial calculations stay browser-only.
 
 - Google Analytics: explicit worldwide consent, changeable cookie settings, GPC protection and closed dashboard action properties. Financial data stays in the browser. Policy v1.7 records the new Google data flow.

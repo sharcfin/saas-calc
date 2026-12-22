@@ -57,7 +57,7 @@ export const BUILD_STAGES: readonly BuildStage[] = [
     goal: "a document detailed enough that someone outside the project could build the tool from it.",
     workLabel: "Produce",
     description:
-      "the screens and how users move through them; every input field with its unit; every output mapped to a glossary formula; the summary-text templates; the visual style; the technical constraints (for this tool: no backend, no accounts, data stays in the browser); and an ordered list of build prompts.",
+      "the screens and how users move through them; every input field with its unit; every output mapped to a glossary formula; the summary-text templates; the visual style; the technical constraints (for this tool: browser-only calculations and input storage, no accounts, and optional recipient-verified email delivery); and an ordered list of build prompts.",
     check:
       "every output traces to a glossary entry, and every open question is listed as a decision to make.",
   },
